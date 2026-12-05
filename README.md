@@ -34,6 +34,29 @@
 
 <table width="100%">
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🧠 <a href="https://github.com/Frank-zhu2000/memohub">memohub</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Agent%20Memory-0284c7?style=flat-square" alt="Agent Memory" />
+        <img src="https://img.shields.io/badge/MCP%20%2B%20PG16%20RLS-6366f1?style=flat-square" alt="MCP + PG16 RLS" />
+        <img src="https://img.shields.io/badge/Eval%20128%2F128-059669?style=flat-square" alt="Eval 128/128" />
+      </p>
+      <p>面向个人日常、团队协作与企业 Agent Infra 的<strong>轻量化可治理开源记忆中台</strong>，以「同核双模 + 1 厚内核 4 薄壳」打通多端 Agent 长期记忆、权限隔离与合规治理。</p>
+      <ul>
+        <li><strong>同核双模与认知召回</strong>：单机 SQLite + <code>sqlite-vec</code> 零外置依赖，切环境变量直连 PG16 + <code>pgvector</code>；支持双时间轴 <code>as_of</code> 回放、中文 BM25 + 向量 RRF、轻图多跳与 Reflect 问答</li>
+        <li><strong>企业级隔离与合规证明</strong>：四档 ACL SQL 下推 + 16 表 <code>FORCE RLS</code>，KMS 信封加密冷归档与防篡改签名擦除证书，实测 <strong>Q1–Q16 128/128 通过 · 零越权 · 零残留</strong>（召回 P95 3.49 ms）</li>
+        <li><strong>多端薄壳与工程化交付</strong>：原生兼容 Claude Code / Cursor / Codex / OpenCode / MCP（11 工具）与零代码 LLM Proxy，内置零构建 <code>/console</code> 治理台与生产级 Helm Chart</li>
+      </ul>
+      <p>
+        <a href="https://frank-zhu2000.github.io/memohub/">🌐 <b>在线展示页</b></a> ·
+        <a href="https://frank-zhu2000.github.io/memohub/diagrams/memohub-architecture.html">🗺️ <b>交互架构图</b></a> ·
+        <a href="https://github.com/Frank-zhu2000/memohub">📦 <b>查看仓库</b></a> ·
+        <a href="https://github.com/Frank-zhu2000/memohub/blob/main/docs/reports/v1.0-eval-and-release-report.md">📊 <b>v1.0 验收报告</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>📘 <a href="https://github.com/Frank-zhu2000/repo-mastery-html">repo-mastery-html</a></h4>
       <p>
